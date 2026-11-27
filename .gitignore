@@ -1,3 +1,5 @@
 .env
 *.log
-.vscode/
+.vscode/nginx/.htpasswd
+
+/nginx/.htpasswd
